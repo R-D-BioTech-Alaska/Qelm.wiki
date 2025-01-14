@@ -7,9 +7,9 @@ Welcome to the **Quantum-Enhanced Language Model (QELM)** GitHub Wiki. This wiki
 
 ## Table
 
-| License | Python Version | Qiskit | Qiskit Aer | GitHub Stars |
-|---------|-----------------|--------|------------|--------------|
-| MIT     | 3.7 - 3.11       | Yes    | Yes        | 150          |
+| License | Python Version | Qiskit | Qiskit Aer | 
+|---------|-----------------|--------|------------|
+| MIT     | 3.7 - 3.11       | Yes    | Yes        |
 
 *Please update the table with the latest information as needed.*
 
